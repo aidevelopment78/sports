@@ -1,0 +1,6 @@
+{
+  "name": "SportCast TV",
+  "description": "Live sports scores, match schedules, and HLS/M3U live TV stream player for cricket, football, and global sports channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
